@@ -1,0 +1,290 @@
+{
+ "w3_AIO": {
+  "ApprovalPreservation": [
+   "ok",
+   "290"
+  ],
+  "PublicationUniqueness": [
+   "ok",
+   "290"
+  ],
+  "CentralPrefix": [
+   "ok",
+   "290"
+  ],
+  "Convergence": [
+   "ok",
+   "290"
+  ]
+ },
+ "w3_AIo": {
+  "ApprovalPreservation": [
+   "FAIL(trace 7)",
+   "147"
+  ],
+  "PublicationUniqueness": [
+   "ok",
+   "770"
+  ],
+  "CentralPrefix": [
+   "FAIL(trace 5)",
+   "49"
+  ],
+  "Convergence": [
+   "FAIL(trace 10)",
+   "770"
+  ]
+ },
+ "w3_AiO": {
+  "ApprovalPreservation": [
+   "FAIL(trace 8)",
+   "197"
+  ],
+  "PublicationUniqueness": [
+   "FAIL(trace 5)",
+   "52"
+  ],
+  "CentralPrefix": [
+   "ok",
+   "1454"
+  ],
+  "Convergence": [
+   "FAIL(trace 13)",
+   "454"
+  ]
+ },
+ "w3_Aio": {
+  "ApprovalPreservation": [
+   "FAIL(trace 7)",
+   "177"
+  ],
+  "PublicationUniqueness": [
+   "FAIL(trace 5)",
+   "63"
+  ],
+  "CentralPrefix": [
+   "FAIL(trace 6)",
+   "47"
+  ],
+  "Convergence": [
+   "FAIL(trace 10)",
+   "990"
+  ]
+ },
+ "w3_aIO": {
+  "ApprovalPreservation": [
+   "FAIL(trace 4)",
+   "28"
+  ],
+  "PublicationUniqueness": [
+   "ok",
+   "638"
+  ],
+  "CentralPrefix": [
+   "ok",
+   "638"
+  ],
+  "Convergence": [
+   "FAIL(trace 14)",
+   "638"
+  ]
+ },
+ "w3_aIo": {
+  "ApprovalPreservation": [
+   "FAIL(trace 4)",
+   "35"
+  ],
+  "PublicationUniqueness": [
+   "ok",
+   "1574"
+  ],
+  "CentralPrefix": [
+   "FAIL(trace 6)",
+   "57"
+  ],
+  "Convergence": [
+   "FAIL(trace 10)",
+   "574"
+  ]
+ },
+ "w3_aiO": {
+  "ApprovalPreservation": [
+   "FAIL(trace 4)",
+   "35"
+  ],
+  "PublicationUniqueness": [
+   "FAIL(trace 5)",
+   "67"
+  ],
+  "CentralPrefix": [
+   "ok",
+   "3020"
+  ],
+  "Convergence": [
+   "FAIL(trace 14)",
+   "020"
+  ]
+ },
+ "w3_aio": {
+  "ApprovalPreservation": [
+   "FAIL(trace 4)",
+   "29"
+  ],
+  "PublicationUniqueness": [
+   "FAIL(trace 6)",
+   "76"
+  ],
+  "CentralPrefix": [
+   "FAIL(trace 5)",
+   "50"
+  ],
+  "Convergence": [
+   "FAIL(trace 10)",
+   "948"
+  ]
+ },
+ "w4_AIO": {
+  "ApprovalPreservation": [
+   "ok",
+   "890"
+  ],
+  "PublicationUniqueness": [
+   "ok",
+   "890"
+  ],
+  "CentralPrefix": [
+   "ok",
+   "890"
+  ],
+  "Convergence": [
+   "ok",
+   "890"
+  ]
+ },
+ "w4_AIo": {
+  "ApprovalPreservation": [
+   "FAIL(trace 7)",
+   "237"
+  ],
+  "PublicationUniqueness": [
+   "ok",
+   "2378"
+  ],
+  "CentralPrefix": [
+   "FAIL(trace 5)",
+   "64"
+  ],
+  "Convergence": [
+   "FAIL(trace 11)",
+   "378"
+  ]
+ },
+ "w4_AiO": {
+  "ApprovalPreservation": [
+   "FAIL(trace 8)",
+   "360"
+  ],
+  "PublicationUniqueness": [
+   "FAIL(trace 6)",
+   "97"
+  ],
+  "CentralPrefix": [
+   "ok",
+   "4502"
+  ],
+  "Convergence": [
+   "FAIL(trace 14)",
+   "502"
+  ]
+ },
+ "w4_Aio": {
+  "ApprovalPreservation": [
+   "FAIL(trace 7)",
+   "276"
+  ],
+  "PublicationUniqueness": [
+   "FAIL(trace 6)",
+   "150"
+  ],
+  "CentralPrefix": [
+   "FAIL(trace 5)",
+   "72"
+  ],
+  "Convergence": [
+   "FAIL(trace 11)",
+   "206"
+  ]
+ },
+ "w4_aIO": {
+  "ApprovalPreservation": [
+   "FAIL(trace 4)",
+   "48"
+  ],
+  "PublicationUniqueness": [
+   "ok",
+   "1970"
+  ],
+  "CentralPrefix": [
+   "ok",
+   "1970"
+  ],
+  "Convergence": [
+   "FAIL(trace 15)",
+   "970"
+  ]
+ },
+ "w4_aIo": {
+  "ApprovalPreservation": [
+   "FAIL(trace 4)",
+   "56"
+  ],
+  "PublicationUniqueness": [
+   "ok",
+   "4874"
+  ],
+  "CentralPrefix": [
+   "FAIL(trace 5)",
+   "78"
+  ],
+  "Convergence": [
+   "FAIL(trace 11)",
+   "874"
+  ]
+ },
+ "w4_aiO": {
+  "ApprovalPreservation": [
+   "FAIL(trace 4)",
+   "52"
+  ],
+  "PublicationUniqueness": [
+   "FAIL(trace 5)",
+   "75"
+  ],
+  "CentralPrefix": [
+   "ok",
+   "9368"
+  ],
+  "Convergence": [
+   "FAIL(trace 15)",
+   "368"
+  ]
+ },
+ "w4_aio": {
+  "ApprovalPreservation": [
+   "FAIL(trace 4)",
+   "52"
+  ],
+  "PublicationUniqueness": [
+   "FAIL(trace 7)",
+   "139"
+  ],
+  "CentralPrefix": [
+   "FAIL(trace 5)",
+   "80"
+  ],
+  "Convergence": [
+   "FAIL(trace 11)",
+   "15136"
+  ]
+ }
+}

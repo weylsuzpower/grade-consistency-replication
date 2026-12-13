@@ -1,0 +1,4 @@
+---- MODULE MC_w3_aio ----
+EXTENDS GradeSync
+MCCmds == <<[c |-> 1, b |-> 0, g |-> 74, after |-> 0], [c |-> 2, b |-> 1, g |-> 74, after |-> 1], [c |-> 3, b |-> 2, g |-> 80, after |-> 2]>>
+====

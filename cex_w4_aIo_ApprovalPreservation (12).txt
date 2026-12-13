@@ -1,0 +1,85 @@
+TLC2 Version 2026.12.06.053005 (rev: ee917f6)
+Running breadth-first search Model-Checking with fp 33 and seed 5221169149267648293 with 4 workers on 2 cores with 1365MB heap and 64MB offheap memory [pid: 1998] (Linux 6.18.44-fc-v1362 amd64, Ubuntu 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /home/claude/ecsa/tla/MC_w4_aIo.tla
+Parsing file /home/claude/ecsa/tla/GradeSync.tla
+Parsing file /tmp/tlc-14850804191671071774/_TLCTrace.tla (jar:file:/home/claude/ecsa/tla/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-14850804191671071774/Naturals.tla (jar:file:/home/claude/ecsa/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-14850804191671071774/Sequences.tla (jar:file:/home/claude/ecsa/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-14850804191671071774/FiniteSets.tla (jar:file:/home/claude/ecsa/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-14850804191671071774/TLC.tla (jar:file:/home/claude/ecsa/tla/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-14850804191671071774/TLCExt.tla (jar:file:/home/claude/ecsa/tla/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-14850804191671071774/Integers.tla (jar:file:/home/claude/ecsa/tla/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module GradeSync
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module MC_w4_aIo
+Linting of module GradeSync
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module MC_w4_aIo
+Starting... (2026-12-08 21:41:33)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-08 21:41:33.
+Error: Invariant ApprovalPreservation is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ exposed = [campus |-> 0, central |-> 0]
+/\ drops = 0
+/\ pubs = <<0, 0, 0, 0>>
+/\ scoreSent = FALSE
+/\ journal = <<>>
+/\ net = {}
+/\ off = [campus |-> <<0, 51>>, central |-> <<0, 51>>]
+/\ receipts = {}
+/\ head = 0
+/\ copies = {}
+/\ cursor = 0
+
+State 2: <TeacherCmd(1) line 58, col 3 to line 68, col 66 of module GradeSync>
+/\ exposed = [campus |-> 1, central |-> 0]
+/\ drops = 0
+/\ pubs = <<1, 0, 0, 0>>
+/\ scoreSent = FALSE
+/\ journal = <<[c |-> 1, g |-> 74]>>
+/\ net = {}
+/\ off = [campus |-> <<1, 74>>, central |-> <<0, 51>>]
+/\ receipts = {1}
+/\ head = 1
+/\ copies = {}
+/\ cursor = 0
+
+State 3: <ReleaseScore line 72, col 3 to line 73, col 90 of module GradeSync>
+/\ exposed = [campus |-> 1, central |-> 0]
+/\ drops = 0
+/\ pubs = <<1, 0, 0, 0>>
+/\ scoreSent = TRUE
+/\ journal = <<[c |-> 1, g |-> 74]>>
+/\ net = {}
+/\ off = [campus |-> <<1, 74>>, central |-> <<0, 51>>]
+/\ receipts = {1}
+/\ head = 1
+/\ copies = {}
+/\ cursor = 0
+
+State 4: <ScoreArrives("campus") line 77, col 3 to line 81, col 97 of module GradeSync>
+/\ exposed = [campus |-> 1, central |-> 0]
+/\ drops = 0
+/\ pubs = <<1, 0, 0, 0>>
+/\ scoreSent = TRUE
+/\ journal = <<[c |-> 1, g |-> 74]>>
+/\ net = {}
+/\ off = [campus |-> <<0, 51>>, central |-> <<0, 51>>]
+/\ receipts = {1}
+/\ head = 1
+/\ copies = {}
+/\ cursor = 0
+
+123 states generated, 56 distinct states found, 34 states left on queue.
+The depth of the complete state graph search is 6.
+Finished in 00s at (2026-12-08 21:41:33)
+Trace exploration spec path: ./MC_w4_aIo_TTrace_1796748093.tla

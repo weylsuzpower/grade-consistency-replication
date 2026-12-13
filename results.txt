@@ -1,0 +1,45 @@
+rule         sched overwrite    dup  unres  median/p95
+A            O          0/20   0/60   0/20  1.976 / 2.408
+A            D         20/20   0/60  20/20  unreached
+A            R          0/20  20/60   0/20  1.405 / 1.916
+A            C1        20/20  20/60   0/20  1.976 / 2.408
+A            C2        20/20  20/60  20/20  unreached
+A            ALL      60/100 60/300 40/100
+B            O          0/20   0/60   0/20  1.976 / 2.408
+B            D          0/20   0/60   0/20  1.405 / 1.916
+B            R          0/20   0/60   0/20  1.405 / 1.916
+B            C1         0/20   0/60   0/20  1.976 / 2.408
+B            C2         0/20   0/60   0/20  1.405 / 1.916
+B            ALL       0/100  0/300  0/100
+L            O          0/20   0/60   0/20  1.976 / 2.408
+L            D         20/20   0/60  20/20  unreached
+L            R          0/20   0/60   0/20  1.405 / 1.916
+L            C1        20/20   0/60  20/20  unreached
+L            C2        20/20   0/60  20/20  unreached
+L            ALL      60/100  0/300 60/100
+B-authority  O          0/20   0/60   0/20  1.976 / 2.408
+B-authority  D         20/20   0/60  20/20  unreached
+B-authority  R          0/20   0/60   0/20  1.405 / 1.916
+B-authority  C1        20/20   0/60   0/20  1.976 / 2.408
+B-authority  C2        20/20   0/60  20/20  unreached
+B-authority  ALL      60/100  0/300 40/100
+B-idem       O          0/20   0/60   0/20  1.976 / 2.408
+B-idem       D          0/20   0/60   0/20  1.405 / 1.916
+B-idem       R          0/20  20/60   0/20  1.405 / 1.916
+B-idem       C1         0/20  20/60   0/20  1.976 / 2.408
+B-idem       C2         0/20  20/60   0/20  1.405 / 1.916
+B-idem       ALL       0/100 60/300  0/100
+B-order      O          0/20   0/60   0/20  1.976 / 2.408
+B-order      D          0/20   0/60   0/20  1.405 / 1.916
+B-order      R          0/20   0/60   0/20  1.405 / 1.916
+B-order      C1         0/20   0/60   0/20  1.976 / 2.408
+B-order      C2         0/20   0/60   0/20  1.405 / 1.916
+B-order      ALL       0/100  0/300  0/100
+
+Exhaustive check: 360 distinct orders of six deliveries
+A            overwrite 360  duplicate 360  prefix-broken 270  not-agreed 360  changed-on-redelivery 180
+B            overwrite   0  duplicate   0  prefix-broken   0  not-agreed   0  changed-on-redelivery   0
+L            overwrite 360  duplicate   0  prefix-broken 270  not-agreed 360  changed-on-redelivery   0
+B-authority  overwrite 360  duplicate   0  prefix-broken   0  not-agreed 360  changed-on-redelivery   0
+B-idem       overwrite 360  duplicate 360  prefix-broken   0  not-agreed  30  changed-on-redelivery 330
+B-order      overwrite 270  duplicate   0  prefix-broken 270  not-agreed 210  changed-on-redelivery   0

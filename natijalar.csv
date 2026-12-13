@@ -1,0 +1,13 @@
+﻿run_id,case,job_key,answer_version,current_version,deliveries,attempts,expected_terminal,actual_terminal,applied_writes,stale_writes,recovery_ms
+20261209T043343Z-552a9bb1,baseline,baseline-01,v1,v1,1,1,completed,completed,1,0,
+20261209T043343Z-552a9bb1,duplicate,duplicate-01,v1,v1,2,1,no_duplicate_write,no_duplicate_write,1,0,
+20261209T043343Z-552a9bb1,worker_restart,worker_restart-01,v1,v1,2,1,backlog_recovered,backlog_recovered,1,0,995.590
+20261209T043343Z-552a9bb1,stale,stale-01,v1,v2,2,2,v1_rejected_v2_applied,v1_rejected_v2_applied,1,0,
+20261209T043343Z-552a9bb1,baseline,baseline-02,v1,v1,1,1,completed,completed,1,0,
+20261209T043343Z-552a9bb1,duplicate,duplicate-02,v1,v1,2,1,no_duplicate_write,no_duplicate_write,1,0,
+20261209T043343Z-552a9bb1,worker_restart,worker_restart-02,v1,v1,2,1,backlog_recovered,backlog_recovered,1,0,1019.009
+20261209T043343Z-552a9bb1,stale,stale-02,v1,v2,2,2,v1_rejected_v2_applied,v1_rejected_v2_applied,1,0,
+20261209T043343Z-552a9bb1,baseline,baseline-03,v1,v1,1,1,completed,completed,1,0,
+20261209T043343Z-552a9bb1,duplicate,duplicate-03,v1,v1,2,1,no_duplicate_write,no_duplicate_write,1,0,
+20261209T043343Z-552a9bb1,worker_restart,worker_restart-03,v1,v1,2,1,backlog_recovered,backlog_recovered,1,0,991.807
+20261209T043343Z-552a9bb1,stale,stale-03,v1,v2,2,2,v1_rejected_v2_applied,v1_rejected_v2_applied,1,0,
